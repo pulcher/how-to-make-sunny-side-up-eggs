@@ -23,6 +23,15 @@ the cooking area clean and the stovetop off. Learners understand that a
 runny yolk is undercooked and carries some food-safety risk; pasteurized
 eggs are recommended for people at higher risk of foodborne illness.
 
+### Target Total Time
+
+About 30 minutes of planned activity, plus any additional time needed
+for the pan to cool safely before washing.
+
+### Planned Number of Stages
+
+4
+
 ### Constraints and Assumptions
 
 This is a short, hands-on course using a household stovetop and frying
@@ -48,12 +57,12 @@ By the end of the course, learners can:
 
 ## Course Path
 
-| Order | Stage | Stage goal | Evidence of completion |
-|-------|-------|------------|------------------------|
-| 1 | Prepare to cook | Set up tools and ingredients and understand safe handling. | Cooking station is ready and learner can describe the runny-yolk safety consideration. |
-| 2 | Cook the egg | Control heat and cook the white while keeping the yolk intact and runny. | Egg has set whites and an intact yolk; learner can explain how they adjusted the heat. |
-| 3 | Serve and evaluate | Plate the egg and check it against the desired result. | Egg is transferred without breaking the yolk and evaluated against the goal. |
-| 4 | Clean up | Leave the stovetop, tools, and work area clean and safe. | Burner is off; hot cookware is cooling safely; tools and work area are cleaned and ingredients are stored. |
+| Order | Stage | Stage goal | Estimated time | Evidence of completion |
+|-------|-------|------------|----------------|------------------------|
+| 1 | [Prepare to cook](stages/01-prepare-to-cook/README.md) | Set up tools and ingredients and understand safe handling. | 5 min | Cooking station is ready and learner can describe the runny-yolk safety consideration. |
+| 2 | [Cook the egg](stages/02-cook-the-egg/README.md) | Control heat and cook the white while keeping the yolk intact and runny. | 15 min | Egg has set whites and an intact yolk; learner can explain how they adjusted the heat. |
+| 3 | [Serve and evaluate](stages/03-serve-and-evaluate/README.md) | Plate the egg and check it against the desired result. | 5 min | Egg is transferred without breaking the yolk and evaluated against the goal. |
+| 4 | [Clean up](stages/04-clean-up/README.md) | Leave the stovetop, tools, and work area clean and safe. | 5 active min, plus cooling time | Burner is off; hot cookware is cooling safely; tools and work area are cleaned and ingredients are stored. |
 
 ## Final Assessment
 
@@ -67,5 +76,14 @@ of foodborne illness.
 
 ## Course Layout
 
-Stages and their lesson/project materials will be added under
-`stages/` as the course is developed.
+```text
+stages/
+  01-prepare-to-cook/
+    README.md
+  02-cook-the-egg/
+    README.md
+  03-serve-and-evaluate/
+    README.md
+  04-clean-up/
+    README.md
+```
